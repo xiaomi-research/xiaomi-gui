@@ -5,7 +5,7 @@
 *Trained and evaluated in a **real-device closed loop** — closing the benchmark-to-reality gap.*
 
 <p>
-  <a href="https://seerray-lab.github.io/Xiaomi-GUI/"><img src="https://img.shields.io/badge/🌐_Project_Page-Xiaomi--GUI-ff6700?style=flat-square" alt="Project Page"/></a>
+  <a href="https://seerray-lab.github.io/Xiaomi-GUI-0-Blog/"><img src="https://img.shields.io/badge/🌐_Project_Page-Xiaomi--GUI-ff6700?style=flat-square" alt="Project Page"/></a>
   <a href="https://huggingface.co/collections/SeerRay-Lab/xiaomi-gui-0"><img src="https://img.shields.io/badge/🤗_HuggingFace-Xiaomi--GUI--0-FFD21E?style=flat-square" alt="HuggingFace"/></a>
 </p>
 
