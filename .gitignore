@@ -1,2 +1,9 @@
 .claude
 .agents
+
+# Python
+__pycache__/
+.venv/
+
+# OS
+.DS_Store
