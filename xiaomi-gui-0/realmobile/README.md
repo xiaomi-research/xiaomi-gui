@@ -44,8 +44,8 @@ Instead of a single pass/fail signal, each task is decomposed into ordered **sub
 | **Overall** | **100** | **1.93** | **57%** | |
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/SeerRay-Lab/Xiaomi-GUI/gh-pages/assets/figs/app_freq_pie.png" width="44%" alt="Application frequency"/>
-  <img src="https://raw.githubusercontent.com/SeerRay-Lab/Xiaomi-GUI/gh-pages/assets/figs/multiapp_bar.png" width="40%" alt="Applications per task"/>
+  <img src="https://raw.githubusercontent.com/SeerRay-Lab/Xiaomi-GUI-0-Blog/main/assets/figs/app_freq_pie.png" width="44%" alt="Application frequency"/>
+  <img src="https://raw.githubusercontent.com/SeerRay-Lab/Xiaomi-GUI-0-Blog/main/assets/figs/multiapp_bar.png" width="40%" alt="Applications per task"/>
 </div>
 
 > 🔎 Browse all 100 tasks — queries, apps, and sub-goal rubrics — on the interactive [**benchmark site**](https://seerray-lab.github.io/Xiaomi-GUI-0-Blog/realmobile/).

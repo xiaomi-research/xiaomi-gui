@@ -63,8 +63,8 @@ RealMobile is built from real user traffic, hand-crafted for reproducible evalua
 | **Overall** | **100** | **1.93** | **57%** | |
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/SeerRay-Lab/Xiaomi-GUI/gh-pages/assets/figs/app_freq_pie.png" width="44%" alt="Application frequency"/>
-  <img src="https://raw.githubusercontent.com/SeerRay-Lab/Xiaomi-GUI/gh-pages/assets/figs/multiapp_bar.png" width="40%" alt="Applications per task"/>
+  <img src="https://raw.githubusercontent.com/SeerRay-Lab/Xiaomi-GUI-0-Blog/main/assets/figs/app_freq_pie.png" width="44%" alt="Application frequency"/>
+  <img src="https://raw.githubusercontent.com/SeerRay-Lab/Xiaomi-GUI-0-Blog/main/assets/figs/multiapp_bar.png" width="40%" alt="Applications per task"/>
 </div>
 
 ## 🗂️ Repository Layout
