@@ -6,7 +6,6 @@
 
 <p>
   <a href="https://seerray-lab.github.io/Xiaomi-GUI-0-Blog/"><img src="https://img.shields.io/badge/🌐_Project_Page-Xiaomi--GUI-ff6700?style=flat-square" alt="Project Page"/></a>
-  <a href="https://huggingface.co/collections/SeerRay-Lab/xiaomi-gui-0"><img src="https://img.shields.io/badge/🤗_HuggingFace-Xiaomi--GUI--0-FFD21E?style=flat-square" alt="HuggingFace"/></a>
 </p>
 
 </div>
@@ -15,9 +14,9 @@
 
 This repository hosts the Xiaomi-GUI series of GUI agents for real mobile environments. Each generation lives in its own top-level directory, with its own README, code, benchmarks, and results.
 
-| Generation | Report | Model | Code | RealMobile<br>Success / Progress | AndroidWorld |
-|---|---|---|---|:---:|:---:|
-| **Xiaomi-GUI-0** | [arXiv 2606.31410](https://arxiv.org/abs/2606.31410) | [HuggingFace](https://huggingface.co/collections/SeerRay-Lab/xiaomi-gui-0) (coming soon) | [`xiaomi-gui-0/`](xiaomi-gui-0/) | 72.0% / 85.8% | 78.9% |
+| Generation | Report | Code | RealMobile<br>Success / Progress | AndroidWorld |
+|---|---|---|:---:|:---:|
+| **Xiaomi-GUI-0** | [arXiv 2606.31410](https://arxiv.org/abs/2606.31410) | [`xiaomi-gui-0/`](xiaomi-gui-0/) | 72.0% / 85.8% | 78.9% |
 
 Results are for Xiaomi-GUI-0-30B-A3B, as reported in the technical report. RealMobile is a real-device benchmark of 100 tasks across 14 live apps, scored by fine-grained sub-goals. See [`xiaomi-gui-0/README.md`](xiaomi-gui-0/README.md) for the full comparison against other models.
 
