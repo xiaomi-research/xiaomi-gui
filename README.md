@@ -9,8 +9,7 @@
 <p>
   <a href="https://seerray-lab.github.io/Xiaomi-GUI-0-Blog/"><img src="https://img.shields.io/badge/🌐_Project_Page-Xiaomi--GUI--0-ff6700?style=flat-square" alt="Project Page"/></a>
   <a href="https://arxiv.org/abs/2606.31410"><img src="https://img.shields.io/badge/arXiv-2606.31410-b31b1b?style=flat-square&logo=arxiv" alt="arXiv"/></a>
-  <a href="https://huggingface.co/collections/SeerRay-Lab/xiaomi-gui-0"><img src="https://img.shields.io/badge/🤗_HuggingFace-Model_coming_soon-FFD21E?style=flat-square" alt="HuggingFace"/></a>
-  <a href="https://github.com/SeerRay-Lab/Xiaomi-GUI"><img src="https://img.shields.io/badge/GitHub-Code-181717?style=flat-square&logo=github" alt="GitHub"/></a>
+  <a href="https://github.com/xiaomi-research/xiaomi-gui"><img src="https://img.shields.io/badge/GitHub-Code-181717?style=flat-square&logo=github" alt="GitHub"/></a>
 </p>
 
 </div>
@@ -19,7 +18,7 @@
 
 - **2026-07** — 🎬 Launched the [**RealMobile Trajectory Viewer**](https://seerray-lab.github.io/Xiaomi-GUI-0-Blog/realmobile/viewer/) — a task-first replay of how all 16 models attempted each of the 100 tasks, step by step on real devices.
 - **2026-06** — 🚀 Released the **Xiaomi-GUI-0** [technical report](https://arxiv.org/abs/2606.31410), code, and evaluation suites.
-- **2026-06** — 🧪 Released [**RealMobile**](https://github.com/SeerRay-Lab/Xiaomi-GUI/tree/main/realmobile), a real-device benchmark across 14 live apps with sub-goal scoring.
+- **2026-06** — 🧪 Released [**RealMobile**](https://github.com/xiaomi-research/xiaomi-gui/tree/main/realmobile), a real-device benchmark across 14 live apps with sub-goal scoring.
 - **2026-06** — 🌐 Launched the [project page](https://seerray-lab.github.io/Xiaomi-GUI-0-Blog/) and the [HuggingFace collection](https://huggingface.co/collections/SeerRay-Lab/xiaomi-gui-0).
 
 ## ✨ What Is Xiaomi-GUI-0?
